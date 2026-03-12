@@ -1,0 +1,1 @@
+it is a deep pearning project on RNN
